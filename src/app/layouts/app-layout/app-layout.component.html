@@ -1,0 +1,13 @@
+<app-navbar (toggleSidebar)="toggleSidebar()"></app-navbar>
+
+<mat-sidenav-container class="layout">
+
+    <mat-sidenav #sidenav mode="side" opened class="sidebar">
+        <app-sidebar></app-sidebar>
+    </mat-sidenav>
+
+    <mat-sidenav-content class="content">
+        <router-outlet></router-outlet>
+    </mat-sidenav-content>
+
+</mat-sidenav-container>

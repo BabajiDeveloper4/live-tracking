@@ -1,0 +1,11 @@
+@use 'variables' as *;
+
+.container {
+  padding: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: $border-radius;
+  padding: 16px;
+}

@@ -1,0 +1,24 @@
+@use '../../../../../theme/variables' as *;
+@use '../../../../../theme/mixins' as mix;
+
+.login-wrapper {
+    height: 100vh;
+    @include mix.flex-center;
+    background: #f5f6fa;
+}
+
+.login-card {
+    width: 360px;
+    padding: 24px;
+    border-radius: $border-radius;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 16px;
+    }
+}
+
+.full-width {
+    width: 100%;
+    margin-bottom: 16px;
+}

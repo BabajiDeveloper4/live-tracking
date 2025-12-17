@@ -1,0 +1,42 @@
+:host {
+    display: block;
+    width: 240px;
+    transition: width 0.3s ease;
+    overflow: hidden;
+}
+
+:host(.collapsed) {
+    width: 70px;
+}
+
+mat-nav-list {
+    width: 100%;
+}
+
+.sidebar {
+    width: 100%;
+    padding: 8px;
+}
+
+a {
+    display: block;
+    padding: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.parent,
+.menu-item {
+    font-weight: 600;
+    padding: 10px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.children {
+    padding-left: 15px;
+}
+
+.active {
+    background: rgba(0, 0, 0, 0.1);
+}
